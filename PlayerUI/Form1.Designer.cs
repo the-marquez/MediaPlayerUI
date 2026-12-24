@@ -439,7 +439,7 @@
             // 
             // panelPlayer
             // 
-            panelPlayer.BackColor = Color.FromArgb(30, 30, 35);
+            panelPlayer.BackColor = Color.FromArgb(30, 30, 30);
             panelPlayer.Dock = DockStyle.Bottom;
             panelPlayer.Location = new Point(250, 461);
             panelPlayer.Name = "panelPlayer";
@@ -448,7 +448,7 @@
             // 
             // panelChildForm
             // 
-            panelChildForm.BackColor = Color.FromArgb(35, 32, 37);
+            panelChildForm.BackColor = Color.FromArgb(35, 35, 35);
             panelChildForm.Controls.Add(pictureBox1);
             panelChildForm.Dock = DockStyle.Fill;
             panelChildForm.Location = new Point(250, 0);
