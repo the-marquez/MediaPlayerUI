@@ -54,10 +54,15 @@
             button3 = new Button();
             button4 = new Button();
             button5 = new Button();
+            panelPlayer = new Panel();
+            panelChildForm = new Panel();
+            pictureBox1 = new PictureBox();
             panelSideMenu.SuspendLayout();
             panelToolsSubMenu.SuspendLayout();
             panelPlaylistSubMenu.SuspendLayout();
             panelMediaSubMenu.SuspendLayout();
+            panelChildForm.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // panelSideMenu
@@ -324,7 +329,7 @@
             btnMediaAlbumsAndArtists.Text = "Albums / Artists";
             btnMediaAlbumsAndArtists.TextAlign = ContentAlignment.MiddleLeft;
             btnMediaAlbumsAndArtists.UseVisualStyleBackColor = true;
-            btnMediaAlbumsAndArtists.Click += btnAlbumsAndArtists_Click;
+            btnMediaAlbumsAndArtists.Click += btnMediaAlbumsAndArtists_Click;
             // 
             // btnMediaAllMedia
             // 
@@ -392,6 +397,7 @@
             // 
             // panelLogo
             // 
+            panelLogo.BackColor = Color.FromArgb(11, 7, 17);
             panelLogo.BackgroundImage = (Image)resources.GetObject("panelLogo.BackgroundImage");
             panelLogo.BackgroundImageLayout = ImageLayout.Zoom;
             panelLogo.Dock = DockStyle.Top;
@@ -431,11 +437,43 @@
             button5.Text = "button5";
             button5.UseVisualStyleBackColor = true;
             // 
+            // panelPlayer
+            // 
+            panelPlayer.BackColor = Color.FromArgb(30, 30, 35);
+            panelPlayer.Dock = DockStyle.Bottom;
+            panelPlayer.Location = new Point(250, 461);
+            panelPlayer.Name = "panelPlayer";
+            panelPlayer.Size = new Size(684, 100);
+            panelPlayer.TabIndex = 1;
+            // 
+            // panelChildForm
+            // 
+            panelChildForm.BackColor = Color.FromArgb(35, 32, 37);
+            panelChildForm.Controls.Add(pictureBox1);
+            panelChildForm.Dock = DockStyle.Fill;
+            panelChildForm.Location = new Point(250, 0);
+            panelChildForm.Name = "panelChildForm";
+            panelChildForm.Size = new Size(684, 461);
+            panelChildForm.TabIndex = 2;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(106, 27);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(454, 408);
+            pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
+            pictureBox1.TabIndex = 0;
+            pictureBox1.TabStop = false;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(934, 561);
+            Controls.Add(panelChildForm);
+            Controls.Add(panelPlayer);
             Controls.Add(panelSideMenu);
             Font = new Font("Segoe UI", 10F);
             MinimumSize = new Size(950, 600);
@@ -446,25 +484,35 @@
             panelToolsSubMenu.ResumeLayout(false);
             panelPlaylistSubMenu.ResumeLayout(false);
             panelMediaSubMenu.ResumeLayout(false);
+            panelChildForm.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
 
         #endregion
 
         private Panel panelSideMenu;
+
         private Panel panelLogo;
+
         private Button btnMedia;
+
         private Panel panelMediaSubMenu;
+
         private Button button3;
         private Button button5;
         private Button button4;
         private Button btnMediaRecently;
         private Button btnMediaAlbumsAndArtists;
+
         private Panel panelPlaylistSubMenu;
+
         private Button btnMediaAllMedia;
         private Button btnMediaFavorites;
         private Button button15;
-        private Panel panel1;
+
+        private Panel panelChildForm; //views
+
         private Button btnPmExportPlaylist;
         private Button btnPmImportPlaylist;
         private Button btnPmMyPlaylists;
@@ -472,12 +520,17 @@
         private Button btnPlaylist;
         private Button button13;
         private Button btnEqualizer;
+
         private Panel panelToolsSubMenu;
+
         private Button btnToolsConverter;
         private Button btnToolsSleepTimer;
         private Button btnToolsTagEditor;
         private Button btnToolsSettings;
         private Button btnTools;
         private Button btnHelp;
+
+        private Panel panelPlayer;
+        private PictureBox pictureBox1;
     }
 }
