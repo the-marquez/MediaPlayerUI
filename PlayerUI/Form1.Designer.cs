@@ -30,33 +30,26 @@
         {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             panelSideMenu = new Panel();
-
-
+            btnHelp = new Button();
             panelToolsSubMenu = new Panel();
-            btnTools = new Button();
             btnToolsConverter = new Button();
             btnToolsSleepTimer = new Button();
             btnToolsTagEditor = new Button();
             btnToolsSettings = new Button();
-
+            btnTools = new Button();
             btnEqualizer = new Button();
-
-            btnHelp = new Button();
-
             panelPlaylistSubMenu = new Panel();
-            btnPlaylist = new Button();
             btnPmExportPlaylist = new Button();
             btnPmImportPlaylist = new Button();
             btnPmMyPlaylists = new Button();
             btnPmNewPlaylist = new Button();
-
+            btnPlaylist = new Button();
             panelMediaSubMenu = new Panel();
-            btnMedia = new Button();
-            btnAlbumsAndArtists = new Button();
+            btnMediaAlbumsAndArtists = new Button();
             btnMediaAllMedia = new Button();
             btnMediaFavorites = new Button();
             btnMediaRecently = new Button();
-
+            btnMedia = new Button();
             panelLogo = new Panel();
             button3 = new Button();
             button4 = new Button();
@@ -129,6 +122,7 @@
             btnToolsConverter.Text = "Converter";
             btnToolsConverter.TextAlign = ContentAlignment.MiddleLeft;
             btnToolsConverter.UseVisualStyleBackColor = true;
+            btnToolsConverter.Click += btnToolsConverter_Click;
             // 
             // btnToolsSleepTimer
             // 
@@ -144,6 +138,7 @@
             btnToolsSleepTimer.Text = "Sleep Timer";
             btnToolsSleepTimer.TextAlign = ContentAlignment.MiddleLeft;
             btnToolsSleepTimer.UseVisualStyleBackColor = true;
+            btnToolsSleepTimer.Click += btnToolsSleepTimer_Click;
             // 
             // btnToolsTagEditor
             // 
@@ -159,6 +154,7 @@
             btnToolsTagEditor.Text = "Tag Editor";
             btnToolsTagEditor.TextAlign = ContentAlignment.MiddleLeft;
             btnToolsTagEditor.UseVisualStyleBackColor = true;
+            btnToolsTagEditor.Click += btnToolsTagEditor_Click;
             // 
             // btnToolsSettings
             // 
@@ -174,6 +170,7 @@
             btnToolsSettings.Text = "Settings";
             btnToolsSettings.TextAlign = ContentAlignment.MiddleLeft;
             btnToolsSettings.UseVisualStyleBackColor = true;
+            btnToolsSettings.Click += btnToolsSettings_Click;
             // 
             // btnTools
             // 
@@ -234,6 +231,7 @@
             btnPmExportPlaylist.Text = "Export";
             btnPmExportPlaylist.TextAlign = ContentAlignment.MiddleLeft;
             btnPmExportPlaylist.UseVisualStyleBackColor = true;
+            btnPmExportPlaylist.Click += btnPmExportPlaylist_Click;
             // 
             // btnPmImportPlaylist
             // 
@@ -249,6 +247,7 @@
             btnPmImportPlaylist.Text = "Import";
             btnPmImportPlaylist.TextAlign = ContentAlignment.MiddleLeft;
             btnPmImportPlaylist.UseVisualStyleBackColor = true;
+            btnPmImportPlaylist.Click += btnPmImportPlaylist_Click;
             // 
             // btnPmMyPlaylists
             // 
@@ -264,6 +263,7 @@
             btnPmMyPlaylists.Text = "My Playlists";
             btnPmMyPlaylists.TextAlign = ContentAlignment.MiddleLeft;
             btnPmMyPlaylists.UseVisualStyleBackColor = true;
+            btnPmMyPlaylists.Click += btnPmMyPlaylists_Click;
             // 
             // btnPmNewPlaylist
             // 
@@ -279,6 +279,7 @@
             btnPmNewPlaylist.Text = "New Playlist";
             btnPmNewPlaylist.TextAlign = ContentAlignment.MiddleLeft;
             btnPmNewPlaylist.UseVisualStyleBackColor = true;
+            btnPmNewPlaylist.Click += btnPmNewPlaylist_Click;
             // 
             // btnPlaylist
             // 
@@ -299,7 +300,7 @@
             // panelMediaSubMenu
             // 
             panelMediaSubMenu.BackColor = Color.FromArgb(35, 32, 37);
-            panelMediaSubMenu.Controls.Add(btnAlbumsAndArtists);
+            panelMediaSubMenu.Controls.Add(btnMediaAlbumsAndArtists);
             panelMediaSubMenu.Controls.Add(btnMediaAllMedia);
             panelMediaSubMenu.Controls.Add(btnMediaFavorites);
             panelMediaSubMenu.Controls.Add(btnMediaRecently);
@@ -309,20 +310,21 @@
             panelMediaSubMenu.Size = new Size(233, 165);
             panelMediaSubMenu.TabIndex = 2;
             // 
-            // btnAlbumsAndArtists
+            // btnMediaAlbumsAndArtists
             // 
-            btnAlbumsAndArtists.Dock = DockStyle.Top;
-            btnAlbumsAndArtists.FlatAppearance.BorderSize = 0;
-            btnAlbumsAndArtists.FlatStyle = FlatStyle.Flat;
-            btnAlbumsAndArtists.ForeColor = Color.LightGray;
-            btnAlbumsAndArtists.Location = new Point(0, 120);
-            btnAlbumsAndArtists.Name = "btnAlbumsAndArtists";
-            btnAlbumsAndArtists.Padding = new Padding(35, 0, 0, 0);
-            btnAlbumsAndArtists.Size = new Size(233, 40);
-            btnAlbumsAndArtists.TabIndex = 3;
-            btnAlbumsAndArtists.Text = "Albums / Artists";
-            btnAlbumsAndArtists.TextAlign = ContentAlignment.MiddleLeft;
-            btnAlbumsAndArtists.UseVisualStyleBackColor = true;
+            btnMediaAlbumsAndArtists.Dock = DockStyle.Top;
+            btnMediaAlbumsAndArtists.FlatAppearance.BorderSize = 0;
+            btnMediaAlbumsAndArtists.FlatStyle = FlatStyle.Flat;
+            btnMediaAlbumsAndArtists.ForeColor = Color.LightGray;
+            btnMediaAlbumsAndArtists.Location = new Point(0, 120);
+            btnMediaAlbumsAndArtists.Name = "btnMediaAlbumsAndArtists";
+            btnMediaAlbumsAndArtists.Padding = new Padding(35, 0, 0, 0);
+            btnMediaAlbumsAndArtists.Size = new Size(233, 40);
+            btnMediaAlbumsAndArtists.TabIndex = 3;
+            btnMediaAlbumsAndArtists.Text = "Albums / Artists";
+            btnMediaAlbumsAndArtists.TextAlign = ContentAlignment.MiddleLeft;
+            btnMediaAlbumsAndArtists.UseVisualStyleBackColor = true;
+            btnMediaAlbumsAndArtists.Click += btnAlbumsAndArtists_Click;
             // 
             // btnMediaAllMedia
             // 
@@ -338,6 +340,7 @@
             btnMediaAllMedia.Text = "All Media";
             btnMediaAllMedia.TextAlign = ContentAlignment.MiddleLeft;
             btnMediaAllMedia.UseVisualStyleBackColor = true;
+            btnMediaAllMedia.Click += btnMediaAllMedia_Click;
             // 
             // btnMediaFavorites
             // 
@@ -353,6 +356,7 @@
             btnMediaFavorites.Text = "Favorites";
             btnMediaFavorites.TextAlign = ContentAlignment.MiddleLeft;
             btnMediaFavorites.UseVisualStyleBackColor = true;
+            btnMediaFavorites.Click += btnMediaFavorites_Click;
             // 
             // btnMediaRecently
             // 
@@ -368,6 +372,7 @@
             btnMediaRecently.Text = "Recently";
             btnMediaRecently.TextAlign = ContentAlignment.MiddleLeft;
             btnMediaRecently.UseVisualStyleBackColor = true;
+            btnMediaRecently.Click += btnMediaRecently_Click;
             // 
             // btnMedia
             // 
@@ -430,14 +435,13 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
-            CancelButton = btnMediaFavorites;
             ClientSize = new Size(934, 561);
             Controls.Add(panelSideMenu);
             Font = new Font("Segoe UI", 10F);
             MinimumSize = new Size(950, 600);
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Form1";
+            Text = "Media Player UI";
             panelSideMenu.ResumeLayout(false);
             panelToolsSubMenu.ResumeLayout(false);
             panelPlaylistSubMenu.ResumeLayout(false);
@@ -455,7 +459,7 @@
         private Button button5;
         private Button button4;
         private Button btnMediaRecently;
-        private Button btnAlbumsAndArtists;
+        private Button btnMediaAlbumsAndArtists;
         private Panel panelPlaylistSubMenu;
         private Button btnMediaAllMedia;
         private Button btnMediaFavorites;

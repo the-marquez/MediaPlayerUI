@@ -8,6 +8,8 @@ namespace PlayerUI
             customizeDesign();
         }
 
+        #region SubMenu Design and Functionality
+
         private void customizeDesign()
         {
             panelMediaSubMenu.Visible = false;
@@ -38,29 +40,108 @@ namespace PlayerUI
             }
         }
 
+        #endregion
+
+        #region Media SubMenu
+
         private void btnMedia_Click(object sender, EventArgs e)
         {
             showSubMenu(panelMediaSubMenu);
         }
 
+        private void btnMediaRecently_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        private void btnMediaFavorites_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        private void btnMediaAllMedia_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        private void btnMediaAlbumsAndArtists_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        #endregion
+
+        #region Playlist SubMenu
         private void btnPlaylist_Click(object sender, EventArgs e)
         {
             showSubMenu(panelPlaylistSubMenu);
         }
 
+        private void btnPmNewPlaylist_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        private void btnPmMyPlaylists_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        private void btnPmImportPlaylist_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        private void btnPmExportPlaylist_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        #endregion
+
+        #region Equalizer Function
         private void btnEqualizer_Click(object sender, EventArgs e)
         {
             hideSubMenu();
         }
 
+        #endregion
+
+        #region Tools SubMenu
         private void btnTools_Click(object sender, EventArgs e)
         {
             showSubMenu(panelToolsSubMenu);
         }
 
+        private void btnToolsSettings_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        private void btnToolsTagEditor_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        private void btnToolsSleepTimer_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        private void btnToolsConverter_Click(object sender, EventArgs e)
+        {
+            hideSubMenu();
+        }
+
+        #endregion
+
+        #region Help Function
         private void btnHelp_Click(object sender, EventArgs e)
         {
             hideSubMenu();
         }
+
+        #endregion
+
     }
-}
+} 
