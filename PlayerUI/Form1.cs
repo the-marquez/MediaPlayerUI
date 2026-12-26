@@ -1,3 +1,5 @@
+using PlayerUI.Views;
+
 namespace PlayerUI
 {
     public partial class Form1 : Form
@@ -84,6 +86,7 @@ namespace PlayerUI
 
         private void btnPmMyPlaylists_Click(object sender, EventArgs e)
         {
+            openChildForm(new PlaylistForm());
             hideSubMenu();
         }
 
@@ -160,8 +163,9 @@ namespace PlayerUI
 
             panelChildForm.Controls.Add(childForm);
             panelChildForm.Tag = childForm;
-            panelChildForm.BringToFront();
-            panelChildForm.Show();
+
+            childForm.BringToFront();
+            childForm.Show();
         }
 
         #endregion
